@@ -81,7 +81,7 @@
           Snippet.destroy_all
           User.destroy_all
           Squad.destroy_all
-          # Disable maintenance mode, sign in as pil0u right away, make him admin, contributor, beta_tester
+          # Disable maintenance mode (aoc config:set aoc MAINTENANCE_MODE=false), sign in as pil0u right away, make him admin, contributor, beta_tester
           User.find_by!(uid: "6788").update!(roles: %i[admin contributor beta_tester])
           InsertNewCompletionsJob.perform_now
           # { pilou: "6788", aquaj: "449", louis: "19049" }

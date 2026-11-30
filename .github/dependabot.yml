@@ -2,7 +2,6 @@ version: 2
 updates:
   - package-ecosystem: "bundler"
     directory: "/"
-    open-pull-requests-limit: 0 # no version-update PRs: upgrades are done by hand before each edition
     schedule:
       interval: "daily"
       time: "17:00"

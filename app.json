@@ -1,0 +1,13 @@
+{
+  "healthchecks": {
+    "web": [
+      {
+        "type": "startup",
+        "name": "faq renders",
+        "path": "/faq",
+        "httpHeaders": [{ "name": "X-Forwarded-Proto", "value": "https" }],
+        "attempts": 5
+      }
+    ]
+  }
+}

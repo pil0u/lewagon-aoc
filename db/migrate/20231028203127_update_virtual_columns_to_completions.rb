@@ -2,7 +2,7 @@
 
 class UpdateVirtualColumnsToCompletions < ActiveRecord::Migration[7.1]
   # Inspired by AddDerivedDataToCompletions
-  BEGINNING_OF_EXERCISES = ActiveSupport::TimeZone["EST"].local(2023, 12, 1, 0, 0, 0).freeze
+  BEGINNING_OF_EXERCISES = ActiveSupport::TimeZone["America/New_York"].local(2023, 12, 1, 0, 0, 0).freeze
   INTERVAL_BETWEEN_EXERCISES = 1.day
 
   def change

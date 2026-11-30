@@ -3,8 +3,8 @@
 source "https://rubygems.org"
 git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
-ruby "3.3.10"
-gem "rails", "~> 7.2.2.1"
+ruby "3.3.14"
+gem "rails", "~> 7.2.3.2"
 
 gem "active_flag"
 gem "blazer"

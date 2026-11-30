@@ -3,7 +3,7 @@
 class Aoc
   class << self
     def year
-      2025
+      2026
     end
 
     def event_timezone

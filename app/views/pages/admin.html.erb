@@ -61,7 +61,9 @@
           # 4. Check the cron jobs
 
           # 5. Reset the database
+          #    Completions go first: the worker recomputes the caches from them every 10 minutes
 
+          Completion.destroy_all
           Cache::SoloPoint.destroy_all
           Cache::SoloScore.destroy_all
           Cache::InsanityPoint.destroy_all
@@ -73,7 +75,6 @@
           Cache::SquadScore.destroy_all
           State.destroy_all
           State.create!(fetch_api_begin: Time.at(0).utc, fetch_api_end: Time.at(0).utc)
-          Completion.destroy_all
           Achievement.destroy_all
           Buddy.destroy_all
           Message.destroy_all
@@ -81,7 +82,8 @@
           Snippet.destroy_all
           User.destroy_all
           Squad.destroy_all
-          # Disable maintenance mode, sign in as pil0u right away, make him admin, contributor, beta_tester
+          # Open with: aoc config:set aoc MAINTENANCE_MODE=false (unsetting the variable does not turn it off),
+          # sign in as pil0u right away, make him admin, contributor, beta_tester
           User.find_by!(uid: "6788").update!(roles: %i[admin contributor beta_tester])
           InsertNewCompletionsJob.perform_now
           # { pilou: "6788", aquaj: "449", louis: "19049" }

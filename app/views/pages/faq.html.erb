@@ -157,6 +157,24 @@
   </details>
 
   <details>
+    <%= render Faq::DetailsSummaryComponent.new(title: "What are the prizes?") %>
+
+    <div class="flex flex-col gap-y-2 text-justify">
+      <p>
+        The top three individual players win:
+      </p>
+      <ul class="ml-7">
+        <li>🥇 Free skill courses of your choice (worth <code class="strong">1900€</code>)</li>
+        <li>
+          🥈 50% off a skill course of your choice (worth <code class="strong">800€</code>) and a
+          <code class="strong">75€</code> voucher card
+        </li>
+        <li>🥉 A <code class="strong">50€</code> voucher card</li>
+      </ul>
+    </div>
+  </details>
+
+  <details>
     <%= render Faq::DetailsSummaryComponent.new(title: "How does the scoring system work?") %>
 
     <div class="flex flex-col gap-y-2 text-justify">

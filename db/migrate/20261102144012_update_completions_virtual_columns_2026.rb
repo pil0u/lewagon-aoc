@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 class UpdateCompletionsVirtualColumns2026 < ActiveRecord::Migration[7.2]
-  BEGINNING_OF_EXERCISES = ActiveSupport::TimeZone["EST"].local(2026, 12, 1, 0, 0, 0).freeze
+  BEGINNING_OF_EXERCISES = ActiveSupport::TimeZone["America/New_York"].local(2026, 12, 1, 0, 0, 0).freeze
   INTERVAL_BETWEEN_EXERCISES = 1.day
 
   def change

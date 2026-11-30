@@ -5,15 +5,13 @@ on:
   push:
     branches: [main]
 
-# Runners are pinned to ubuntu-24.04: on newer images, ruby/setup-ruby only
-# provides the latest patch of each Ruby series, not the one in .ruby-version.
 jobs:
   rubocop:
     # Ruby static code analyzer and formatter
     # https://github.com/rubocop/rubocop
 
     name: RuboCop
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@v4
@@ -31,7 +29,7 @@ jobs:
     # https://github.com/Shopify/erb_lint
 
     name: ERB Lint
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@v4
@@ -46,7 +44,7 @@ jobs:
 
   rspec:
     name: RSpec
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@v4

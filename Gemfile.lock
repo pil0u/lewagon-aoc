@@ -103,7 +103,7 @@ GEM
       safely_block (>= 1)
     bootsnap (1.18.4)
       msgpack (~> 1.2)
-    brakeman (6.2.2)
+    brakeman (8.1.1)
       racc
     builder (3.3.0)
     bundler-audit (0.9.2)

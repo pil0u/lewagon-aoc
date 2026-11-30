@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 class AddDerivedDataToCompletions < ActiveRecord::Migration[7.0]
-  BEGINNING_OF_EXERCISES = ActiveSupport::TimeZone["EST"].local(2022, 12, 1, 0, 0, 0).freeze
+  BEGINNING_OF_EXERCISES = ActiveSupport::TimeZone["America/New_York"].local(2022, 12, 1, 0, 0, 0).freeze
   INTERVAL_BETWEEN_EXERCISES = 1.day
 
   def change

@@ -1,0 +1,38 @@
+---
+# Accepted until the major upgrades (see #778). Drop a block once its gem is upgraded.
+ignore:
+  # rails 7.2, fixed in 8.0.5.2 / 8.1.4.1
+  - GHSA-2586-8ghr-69fj
+  - GHSA-2p2f-4rq4-gjwc
+  - GHSA-3f4q-8x5m-76v8
+  - GHSA-3w93-6hmw-whh4
+  - GHSA-5957-c7qm-m469
+  - GHSA-68p9-83h6-5wpj
+  - GHSA-8474-xrp6-wh69
+  - GHSA-f3w6-w445-fwh9
+  - GHSA-gmj8-hvj3-49mw
+  - GHSA-hfr4-8rjc-97m2
+  - GHSA-p2pm-g2h6-7j5j
+  - GHSA-r9jg-fmfx-2gv6
+  - GHSA-rq8q-p985-fjq7
+  - GHSA-rwvh-fw6r-pwvp
+  - GHSA-v6rj-xm57-3p59
+  - GHSA-v924-7rp8-4mxh
+  - GHSA-wm3x-v3qw-4jh3
+  - GHSA-x6mj-8jx9-qhqv
+  # puma 6, fixed in 7.2.3
+  - GHSA-2vqw-3mp8-cgmx
+  - GHSA-4v6q-hvv7-49h9
+  - GHSA-86xc-wrr9-xmmq
+  - GHSA-jm4r-w4xx-qxw7
+  - GHSA-m5xw-3hrw-qcmf
+  - GHSA-qpgp-93vx-g8v8
+  - GHSA-r885-m39c-939g
+  - GHSA-rf6g-xhmp-gm7v
+  - GHSA-x646-wp7c-h9mg
+  - GHSA-xw3h-pgr9-3vg7
+  # devise 4, fixed in 5.0.4
+  - GHSA-57hq-95w6-v4fc
+  - GHSA-jp94-3292-c3xv
+  # view_component 3, fixed in 4.14.0
+  - GHSA-8qw7-6phv-7q6p
